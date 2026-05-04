@@ -18,6 +18,22 @@
   margin-bottom: 1.25rem;
 }
 
+.test-button {
+  margin-bottom: 1.25rem;
+  padding: 0.5rem 0.85rem;
+  font: inherit;
+  font-weight: 500;
+  color: #08060d;
+  background: #ffd84d;
+  border: 1px solid #d5a900;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.test-button:hover {
+  filter: brightness(1.03);
+}
+
 .add input {
   flex: 1;
   min-width: 0;
