@@ -36,21 +36,7 @@ export default function App() {
         <button type="submit">Add</button>
       </form>
 
-      <button
-        type="button"
-        onClick={logTesting}
-        style={{
-          marginBottom: '1.25rem',
-          padding: '0.5rem 0.85rem',
-          font: 'inherit',
-          fontWeight: 500,
-          color: '#08060d',
-          background: 'yellow',
-          border: '1px solid #d4b106',
-          borderRadius: 6,
-          cursor: 'pointer',
-        }}
-      >
+      <button type="button" className="test-button" onClick={logTesting}>
         Test
       </button>
 
