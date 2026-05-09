@@ -49,6 +49,11 @@
   filter: brightness(1.03);
 }
 
+.add .test-button {
+  background: #facc15;
+  border-color: #ca8a04;
+}
+
 .empty {
   margin: 0;
   color: var(--text-muted);
