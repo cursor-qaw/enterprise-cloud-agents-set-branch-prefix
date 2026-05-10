@@ -32,6 +32,14 @@ export default function App() {
         <button type="submit">Add</button>
       </form>
 
+      <button
+        className="test-button"
+        type="button"
+        onClick={() => console.log('Testing')}
+      >
+        Test
+      </button>
+
       {items.length === 0 ? (
         <p className="empty">No tasks yet.</p>
       ) : (
