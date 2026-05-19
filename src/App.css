@@ -12,6 +12,22 @@
   font-weight: 600;
 }
 
+.test-button {
+  margin: 0 0 1.25rem;
+  padding: 0.5rem 0.85rem;
+  font: inherit;
+  font-weight: 600;
+  color: #1f1f1f;
+  background: #ffd633;
+  border: 1px solid #e0b800;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.test-button:hover {
+  background: #ffdf5d;
+}
+
 .add {
   display: flex;
   gap: 0.5rem;
